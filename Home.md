@@ -6,7 +6,7 @@ Setup [`~/.pypirc`](https://packaging.python.org/en/latest/distributing/#uploadi
 
 ```
 python setup.py bdist
-python setup.py upload -r pipit
+python setup.py upload -r pypi
 ```
 
 
